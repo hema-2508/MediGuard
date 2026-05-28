@@ -1,0 +1,35 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:13
+    container_name: mediguard_db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: mediguard
+    ports:
+      - "5432:5432"
+    volumes:
+      - ../database/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  backend:
+    build: ../backend
+    container_name: mediguard_backend
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_started
+      
+    environment:
+      DATABASE_URL: postgresql://postgres:postgres@db:5432/mediguard
+
+  frontend:
+    build: ../frontend
+    container_name: mediguard_frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend

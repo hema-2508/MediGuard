@@ -1,0 +1,11 @@
+frontend/node_modules/
+mediguard_env/
+
+__pycache__/
+*.pyc
+.env
+dist/
+build/
+.vscode/
+.idea/
+.cache/

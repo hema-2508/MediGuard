@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.login-page {
+  height: 100vh;
+  background: linear-gradient(135deg, #0b3d91, #1677ff, #52c4ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(3px);
+}
+
+.login-card {
+  position: relative;
+  z-index: 2;
+  width: 420px;
+  background: rgba(255,255,255,0.96);
+  padding: 36px;
+  border-radius: 22px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.18);
+}
+
+.logo-section {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.logo-section h1 {
+  font-size: 32px;
+  color: #0b3d91;
+  margin-bottom: 8px;
+}
+
+.logo-section p {
+  color: #666;
+  font-size: 14px;
+}
+
+form label {
+  display: block;
+  margin-top: 14px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+}
+
+form input:focus,
+form select:focus {
+  border-color: #1677ff;
+}
+
+form button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #1677ff;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #0f63d8;
+}
+
+.forgot {
+  text-align: right;
+  margin-top: 12px;
+}
+
+.forgot a {
+  color: #1677ff;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.message {
+  margin-top: 16px;
+  text-align: center;
+  font-weight: bold;
+  color: #0b3d91;
+}
+
+.footer-note {
+  margin-top: 22px;
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+}
